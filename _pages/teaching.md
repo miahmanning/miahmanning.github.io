@@ -5,6 +5,17 @@ author_profile: true
 ---
 Teaching & Outreach
 ----------
+**Graduate Student Teaching Certificate Program**
+
+Miah has completed the [MIT Teaching and Learning Laboratory Graduate Student Teaching Certificate Program](https://tll.mit.edu/programming/teaching-certificate-pathways/grad-teaching-development-tracks/). The certificate program consisted of four multi-day, interactive workshops to develop key skills to support teaching including syllabus development, incorporating active learning, and fostering an inclusive classroon.
+
+**Teaching Assistant Roles**
+
+- _**MIT-WHOI Joint Program 7.470 Biological Oceanography**_
+Miah conducted bi-weekly recitation sections, graded problem sets and daily assignments, advised professors on student performance, and taught a guest lecture titled “Chemical Signaling & Microbial Interactions”.
+- _**MIT-WHOI Joint Program 12.739 Marine Microbiology and Biogeochemistry**_ 
+Miah led weekly recitations and taught a guest lecture titled, “The Phycosphere Under Stress: Investigating algal-bacteria dynamics in a changing ocean”.
+
 
 **Woods Hole Science Stroll**
 
@@ -46,11 +57,3 @@ As of September 2023, Miah became a mentor for the [Geoscience Education Mentors
 <center><p align="center" style="max-width:70%;"><img src="../images/jp-ask.png" /></p></center>
 
 In September 2023, Miah became a mentor for the [Joint Program Applicant Support & Knowledgebase](https://mit.whoi.edu/admissions/apply/jp-applicant-support-knowledgebase-jp-ask/) (JP-ASK) progam at WHOI. This program pairs current graduate students and prospective students to help prospective students with the application process as well as offer insight to life as a graduate student at WHOI. Miah has mentored two students through this program by helping them find potential advisors ad connecting them with members of the lab of interest, reviewing application material, finding external funding oppurtunities, and chatting about the pros and cons of the MIT-WHOI Joint Program. Since Miah did not know about this program when she applied to WHOI, she wants to particpate and spread the word about this amazing resource for prospective students! As of July 2024, Miah also serves on the student board for JP-ASK, taking on a larger role in organizing the program.
-
-**WHOI Graduate Student Union (GSU) Bargaining Committee (BC)**
-
-<center><p align="center" style="max-width:30%;"><img src="../images/WHOIGradUnionLogo.png" /></p></center>
-
-On July 19th, 2024, the WHOI GSU was officially recognized and the BC is actively negotiating with WHOI for the first WHOI GSU contract. Miah is an at-large representative and serves on a committee of 8 fellow WHOI graduate students representating all 5 WHOI departments and 3 at-large repreentatives. Miah believes that having a student union at WHOI is critical for codifying the part of the mIT-WHOI Joint Program that students love and having actionable tactics to change what students want to see changed. The WHOI GSU protects the rights and safety Joint Program students, creating an environment where students can speak honestly and feel supported by their peers and by our institution.
-
-Find the WHOI GSU on [Twitter](https://twitter.com/whoigradunion)!
