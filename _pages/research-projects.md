@@ -42,7 +42,8 @@ for forecasting changing marine ecosystems and biogeochemistry.
 <p align="center">
   <iframe
     src="https://drive.google.com/file/d/1hU9iph1c4itjo3y4TImlAqzcD8zmCuPO/preview"
-    width="80%"
+    title="WHOI Bioseminar Nov. 19, 2026"
+    width="100%"
     height="480"
     allowfullscreen>
   </iframe>
