@@ -8,21 +8,43 @@ author_profile: true
 Current Projects
 --------------
 
-**Disentangleing the Role of the Phycosphere in the Thermal Range of Toxic *Pseudo-nitzschia spp.***
-
+**Signatures of phytoplankton-bacteria interactions hidden within the *Marinobacter* pangenome**
 _[Woods Hole Oceanographic Institution](https://www.whoi.edu/), Advised by [Dr. Harriet Alexander](https://alexanderlabwhoi.github.io)_
 
-<center><p align="center" style="max-width:60%;"><img src="../images/pseumu.jpg" /></p></center>
+The bacterial genus *Marinobacter* is globally distributed and abundant across a wide array of aquatic environments and has been observed to associate with phytoplankton. The ubiquity of *Marinobacter* may stem from its “opportunitrophic” genomic potential, marked by broad metabolic versatility, environmental sensing and motility, as well as diverse transport and defense mechanisms. The genetic foundation of phytoplankton-bacteria associations may be inferred from metabolic links between the taxa of interest. We isolated and sequenced Marinobacter genomes from cultures of the coccolithophore *Gephyrocapsa huxleyi* to perform pangenomic analyses with phytoplankton-associated and free-living Marinobacter genomes from the literature. By comparing genome size, pathway diversity, and pathway enrichment, we will identify genomic features indicative of phytoplankton-bacteria associations ranging from mutualism to antagonism as well as *G. huxleyi*-specific relationships. In conjunction with pangenome analysis, we will perform *G. huxleyi*-*Marinobacter* co-culture experiments to assess the impact of the sequenced *Marinobacter* on *G. huxleyi* growth and oxidative stress response which was used as an indicator of bacterial pathogenesis. Ultimately, this study works toward advancing the use of pangenomic analyses to identify genetic features that may allow us to predict the nature of phytoplankton-bacteria symbiotic interactions.
 
-One significant challenge arising at the crossroads of public health and ecosystem management is how harmful algal bloom (HAB) species will change in response to global ocean warming. The domoic acid (DA)-producing diatom genus _Pseudo-nitzschia_ is one of the most common HABs along the U.S. West Coast and has a growing presence in the Gulf of Maine (GOM). In the Monterey Bay in 2015 and the GOM in 2016, anomalously warm water masses triggered toxic _Pseudo-nitzschia_ blooms. Understanding the response of _Pseudo-nitzschia_ to a broad range of temperatures is crucial for comprehending HAB dynamics now and in the future. HAB species are often studied in isolation; however, in the natural environment, interactions between heterotrophic marine bacteria and phytoplankton can greatly influence biogeochemical cycling and microbial community structure and function. This interface, termed the phycosphere, is where bacteria and phytoplankton can exchange molecules. This exchange may make microbes more resilient to thermal stress. Though studies have investigated how ocean warming affects _Pseudo-nitzschia_ cell-physiology, there is limited research on how temperature impacts _Pseudo-nitzschia_ and bacteria interactions. The objective of this research is to understand how bacteria-phytoplankton interactions are impacted by thermal stress and how phycosphere composition and exchange of metabolites impacts a host's thermal tolerance and bloom dynamics across coastal and open ocean environments. This study will measure the thermal performance of axenic and xenic strains of _Pseudo-nitzschia spp._ and determine the impact of temperature on bacterial community composition and recruitment. Furthermore, we will isolate individual bacterial members of the _Pseudo-nitzschia spp._ phycosphere and run a series of pairwise bacteria-phytoplankton co-cultures to understand a synthetic bacterial community to elucidate complex host-microbiome interactions.
-
-**Exploring Synergistic Effects of Thermal Stress and Nitrogen Limitation in *Gephyrocapsa huxleyi***
-
+**The Interplay of Nitrogen Limitation and Warming on Phytoplankton Physiology and Microbial Osmolytes**
 _[Woods Hole Oceanographic Institution](https://www.whoi.edu/), Advised by [Dr. Harriet Alexander](https://alexanderlabwhoi.github.io), Contributions by [Arianna Krinos](https://akrinos.github.io)_
 
-_Gephyrocapsa huxleyi_ (referred to after as _G. hux_) is a highly abundant and cosmopolitan coccolithophore with a variable pan genome. This genetic diversity may be a driving cause of the success of _G. hux_ in many different environments and niches. While many experiments have looked at the individual effects of nutrient and temperature limitation, looking at the synergistic effects of nutrients and temperature is understudied. This study is looking at two strains (RCC914 and RCCC874) of _G. hux_ at three temperature above the thermal optima in nitrate limited and nitrated replete conditions. The goal is to understand how co-limitation affects the associated bacterial community, the transcriptional repsonse of _G. hux_, the impact on osmolyte production, and intraspecies differneces.
+Elevated sea surface temperatures and stronger sea surface stratification is projected to 
+reduce upwelling and decrease surface inorganic nitrogen (N) concentrations. The 
+relationship between warming and N-limitation and their combined effects on 
+phytoplankton physiology and ecology remains uncertain. In this study, we used the model 
+haptophyte and most abundant coccolithophore in modern oceans, _Gephyrocapsa huxleyi_ , 
+to investigate how warming and N limitation affect phytoplankton cellular processes and 
+whether these responses are conserved between strains. We hypothesized that organic 
+osmolytes (small, often nutrient-rich metabolites that cells up- or downregulate in response 
+to stressors) may be one strategy for _G. huxleyi_ to dynamically and rapidly respond to 
+multiple stressors. We showed that warming and N limitation have dominant control over 
+different cellular processes. Warming primarily drives differences in growth rate while N limitation significantly changes cellular stoichiometry. _G. huxleyi_ increased production of 
+osmolytes in response to warming, suggesting osmolytes play an important role as a 
+thermal stress response by stabilizing proteins and lipid membranes. _G. huxleyi_ 
+downregulated nitrogenous osmolytes under N limitation, suggesting these osmolytes are 
+scavenged when N is scarce. N limitation, rather than warming, exerts a stronger influence 
+on the osmolyte pool composition when _G. huxleyi_ responds to co-stress. We also show that 
+the amino acid derivative, ectoine, is an ecologically important osmolyte that may serve as a 
+chemical link between _G. huxleyi_ and its bacterial community. This work adds to our 
+understanding of how phytoplankton respond to future ocean conditions with implications 
+for forecasting changing marine ecosystems and biogeochemistry. 
 
-<center><p align="center" style="max-width:60%;"><img src="../images/2023-12-10_11-20-45_050.jpg" /></p></center>
+<p align="center">
+  <iframe
+    src="https://drive.google.com/file/d/1hU9iph1c4itjo3y4TImlAqzcD8zmCuPO/preview"
+    width="80%"
+    height="480"
+    allowfullscreen>
+  </iframe>
+</p>
 
 Past Projects
 --------------
