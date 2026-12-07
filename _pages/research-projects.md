@@ -9,11 +9,13 @@ Current Projects
 --------------
 
 **Signatures of phytoplankton-bacteria interactions hidden within the *Marinobacter* pangenome**
+
 _[Woods Hole Oceanographic Institution](https://www.whoi.edu/), Advised by [Dr. Harriet Alexander](https://alexanderlabwhoi.github.io)_
 
 The bacterial genus *Marinobacter* is globally distributed and abundant across a wide array of aquatic environments and has been observed to associate with phytoplankton. The ubiquity of *Marinobacter* may stem from its “opportunitrophic” genomic potential, marked by broad metabolic versatility, environmental sensing and motility, as well as diverse transport and defense mechanisms. The genetic foundation of phytoplankton-bacteria associations may be inferred from metabolic links between the taxa of interest. We isolated and sequenced Marinobacter genomes from cultures of the coccolithophore *Gephyrocapsa huxleyi* to perform pangenomic analyses with phytoplankton-associated and free-living Marinobacter genomes from the literature. By comparing genome size, pathway diversity, and pathway enrichment, we will identify genomic features indicative of phytoplankton-bacteria associations ranging from mutualism to antagonism as well as *G. huxleyi*-specific relationships. In conjunction with pangenome analysis, we will perform *G. huxleyi*-*Marinobacter* co-culture experiments to assess the impact of the sequenced *Marinobacter* on *G. huxleyi* growth and oxidative stress response which was used as an indicator of bacterial pathogenesis. Ultimately, this study works toward advancing the use of pangenomic analyses to identify genetic features that may allow us to predict the nature of phytoplankton-bacteria symbiotic interactions.
 
 **The Interplay of Nitrogen Limitation and Warming on Phytoplankton Physiology and Microbial Osmolytes**
+
 _[Woods Hole Oceanographic Institution](https://www.whoi.edu/), Advised by [Dr. Harriet Alexander](https://alexanderlabwhoi.github.io), Contributions by [Arianna Krinos](https://akrinos.github.io)_
 
 Elevated sea surface temperatures and stronger sea surface stratification is projected to 
